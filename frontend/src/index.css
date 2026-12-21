@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-paper: #eef1f4;
+  --color-ink: #14213d;
+  --color-prim: #0f8b8d;
+  --color-kruskal: #5b4bdb;
+  --color-hot: #f28f3b;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-paper font-sans text-ink antialiased; font-variant-numeric: tabular-nums; }
